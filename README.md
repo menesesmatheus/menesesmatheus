@@ -68,6 +68,12 @@ Data Warehouse em SQL Server com **Arquitetura Medalhão (Bronze, Silver e Gold)
 
 ---
 
+## 💼 Background
+
+6+ anos em TI (suporte a sistemas, bancos de dados e infraestrutura) em empresas como Selbetti, BetterIT, Go Ahead e Centauro. Uso SQL em produção para investigar e corrigir dados e gerar relatórios, além de testar endpoints no Postman e analisar logs de integração para encontrar falhas entre sistemas. Isso me dá uma visão prática de como o dado e as integrações se comportam fora do ambiente de estudo.
+
+---
+
 ## 📬 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meneses-matheus/)
